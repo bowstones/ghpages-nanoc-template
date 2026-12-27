@@ -3,7 +3,7 @@
 passthrough '/robots.txt'
 
 compile '/**/*.html' do
-  layout '/default.*'
+  layout '/page.html'
 
   if item.identifier =~ '**/index.*'
     write item.identifier.to_s
