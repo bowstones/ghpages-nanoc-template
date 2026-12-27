@@ -33,7 +33,7 @@ jobs:
         run: sudo gem install bundler
 
       - name: Set up Nanoc and dependencies
-        run: bundle install
+        run: sudo bundle install
 
       - name: Run Nanoc
         run: bundle exec nanoc compile
